@@ -1,0 +1,27 @@
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  min-height: 100%;
+  background: #071522;
+  font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+}
+#stage {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 12px;
+  background:
+    radial-gradient(900px 420px at 18% -8%, rgba(64, 224, 170, .28), transparent 62%),
+    radial-gradient(820px 460px at 86% -4%, rgba(120, 92, 255, .3), transparent 64%),
+    linear-gradient(180deg, #0a2036, #050f1a);
+}
+#game {
+  width: min(1280px, 100%);
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, .55), 0 0 0 3px rgba(140, 240, 205, .25);
+  background: #dceef2;
+  touch-action: none;
+}
+#fallback { display: none; color: #dff6ee; }
